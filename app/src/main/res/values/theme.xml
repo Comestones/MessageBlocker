@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">短信分拣</string>
+    <color name="page">#F5F7F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#172D29</color>
+    <color name="muted">#516660</color>
+    <color name="stroke">#D6E2DC</color>
+    <color name="primary">#00695A</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="keep_bg">#D7F3E7</color>
+    <color name="keep_text">#075544</color>
+    <color name="ad_bg">#FFE7CC</color>
+    <color name="ad_text">#7D3804</color>
+    <bool name="light_bars">true</bool>
+    <style name="PlatformTheme" parent="android:style/Theme.Material.Light.NoActionBar" />
+    <style name="AppTheme" parent="PlatformTheme">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/page</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

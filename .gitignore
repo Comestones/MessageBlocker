@@ -1,0 +1,14 @@
+.tools/
+.gradle/
+.idea/
+local.properties
+**/build/
+*.jks
+*.keystore
+*.p12
+*.idsig
+*.dpapi
+*.pem
+*.key
+/Advertise message block.md
+/dist/SmsFilter-preview.apk

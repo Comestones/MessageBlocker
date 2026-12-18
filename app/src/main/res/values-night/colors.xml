@@ -1,0 +1,15 @@
+<resources>
+    <style name="PlatformTheme" parent="android:style/Theme.Material.NoActionBar" />
+    <color name="page">#101B19</color>
+    <color name="surface">#192925</color>
+    <color name="ink">#E6F2EC</color>
+    <color name="muted">#AEC5BB</color>
+    <color name="stroke">#385049</color>
+    <color name="primary">#86DBC3</color>
+    <color name="on_primary">#063E34</color>
+    <color name="keep_bg">#133F36</color>
+    <color name="keep_text">#A8F0D8</color>
+    <color name="ad_bg">#492C15</color>
+    <color name="ad_text">#FFD5A9</color>
+    <bool name="light_bars">false</bool>
+</resources>
